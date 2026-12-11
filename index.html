@@ -287,9 +287,13 @@ addDoc(
 
 }
 
-function deleteSong(id){
+async function deleteSong(id){
 
  if(confirm("Delete ಮಾಡಲಾ?")){
+
+   await deleteDoc(
+     doc(window.db,"posts",id)
+   );
 
    songs =
    songs.filter(s=>s.id!==id);
@@ -299,7 +303,6 @@ function deleteSong(id){
  }
 
 }
-
 function editSong(id){
 
  let song =
@@ -395,11 +398,13 @@ setTimeout(loadSongs,1000);
 </script>
   <script type="module">
 import { initializeApp } from "https://www.gstatic.com/firebasejs/12.2.1/firebase-app.js";
-import {
+mport {
   getFirestore,
   collection,
   getDocs,
-  addDoc
+  addDoc,
+  deleteDoc,
+  doc
 } from "https://www.gstatic.com/firebasejs/12.2.1/firebase-firestore.js";
 
 const firebaseConfig = {
