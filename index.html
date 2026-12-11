@@ -353,6 +353,35 @@ render();
 
 
 </script>
+  <script type="module">
+import { initializeApp } from "https://www.gstatic.com/firebasejs/12.2.1/firebase-app.js";
+import {
+  getFirestore,
+  collection,
+  getDocs,
+  addDoc
+} from "https://www.gstatic.com/firebasejs/12.2.1/firebase-firestore.js";
+
+const firebaseConfig = {
+  apiKey: "AIzaSyCLeh8FszmsPIcU60ldGv2AB4_t_QR722M",
+  authDomain: "swami-purushottamananda.firebaseapp.com",
+  projectId: "swami-purushottamananda",
+  storageBucket: "swami-purushottamananda.firebasestorage.app",
+  messagingSenderId: "702263010492",
+  appId: "1:702263010492:web:0b339b0482c20233dedcb9"
+};
+
+const app = initializeApp(firebaseConfig);
+const db = getFirestore(app);
+
+window.db = db;
+window.collection = collection;
+window.getDocs = getDocs;
+window.addDoc = addDoc;
+
+document.getElementById("status").innerHTML =
+"✅ Firebase Connected";
+</script>
 </body>
 </html>
 
