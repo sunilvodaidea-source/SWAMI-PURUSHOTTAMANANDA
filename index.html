@@ -269,7 +269,20 @@ function addNewSong(){
  });
 
  document.getElementById("songName").value="";
-
+addDoc(
+  collection(window.db, "posts"),
+  {
+    name: name,
+    type: "Audio",
+    createdAt: new Date()
+  }
+)
+.then(() => {
+  console.log("Saved to Firestore");
+})
+.catch((err) => {
+  console.error(err);
+});
  render();
 
 }
