@@ -385,11 +385,11 @@ async function loadSongs(){
     let data = doc.data();
 
     songs.push({
-      id: doc.id,
-      name: data.name,
-      type: data.type || "Audio",
-      url: "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3"
-    });
+  id: doc.id,
+  name: data.name,
+  type: data.type || "Audio",
+  url: data.url || ""
+});
 
   });
 
