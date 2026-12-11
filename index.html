@@ -278,11 +278,12 @@ document.getElementById("songUrl").value;
  document.getElementById("songName").value="";
 addDoc(
   collection(window.db, "posts"),
-  {
-    name: name,
-    type: "Audio",
-    createdAt: new Date()
-  }
+{
+  name: name,
+  url: url,
+  type: "Audio",
+  createdAt: new Date()
+}
 )
 .then(() => {
   console.log("Saved to Firestore");
