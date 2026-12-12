@@ -251,7 +251,7 @@ async function loadSongs() {
       songs.unshift({ id: ref.id, name: "ಸ್ವಾಮಿ ಪುರುಷೋತ್ತಮಾನಂದ ಪ್ರವಚನ - 1", type: "Audio", url: MEGA_DEFAULT_URL });
     }
     render();
-    document.getElementById("status").textContent = "✅ ಚಿನ್ವತ (ಸುನಿಲ್) ";
+    document.getElementById("status").textContent = " ಚಿನ್ವತ (ಸುನಿಲ್) ";
   } catch (err) {
     document.getElementById("status").textContent = "⚠️ Firebase ಸಂಪರ್ಕ ಪರಿಶೀಲಿಸಿ";
     console.error("loadSongs error:", err);
