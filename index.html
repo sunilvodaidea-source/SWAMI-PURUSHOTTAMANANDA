@@ -216,11 +216,16 @@ function playSong(id){
 
  let song = songs.find(s => s.id === id);
 
- if(!song){
-   alert("Song not found");
-   return;
- }
+ if(!song) return;
 
+ document.getElementById("player").src = song.url;
+
+ document.getElementById("player").play();
+
+ document.getElementById("nowTitle").innerText =
+ song.name;
+
+}
  
  song.url;
 
