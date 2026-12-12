@@ -214,13 +214,13 @@ onclick="window.open('${song.url}','_blank')">
 
 function playSong(id){
 
- let song = songs.find(s => s.id === id);
-
- console.log("URL=", song.url);
-
- document.getElementById("player").src = song.url;
+ document.getElementById("player").src =
+ "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3";
 
  document.getElementById("player").play();
+
+ document.getElementById("nowTitle").innerText =
+ "Test Audio";
 
 }
  
