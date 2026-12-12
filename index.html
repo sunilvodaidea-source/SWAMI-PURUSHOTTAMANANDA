@@ -211,10 +211,15 @@ onclick="window.open('${song.url}','_blank')">
 
 }
 
-function playSong(id){
+unction playSong(id){
 
- let song =
- songs.find(s=>s.id===id);
+ let song = songs.find(s => s.id === id);
+
+ window.open(song.url, "_blank");
+
+}
+
+ 
 
  document.getElementById("player").src =
  song.url;
