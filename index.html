@@ -215,7 +215,12 @@ function playSong(id){
 
  let song = songs.find(s => s.id === id);
 
+ if(!song) return;
+
  window.open(song.url, "_blank");
+
+ document.getElementById("nowTitle").innerText =
+ song.name;
 
 }
 
