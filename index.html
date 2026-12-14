@@ -163,10 +163,10 @@ function openSong(id) {
 
 function showAdminLogin() {
   const key = prompt("Admin Password");
-  if (key =swami123) {
+  if (key === ADMIN_KEY) {
     isAdmin = true;
-    const btn = document.getElementById("ಚಿನ್ವತ (ಸುನಿಲ್)");
-    btn.textContent = "🚪"; btn.onclick = logoutAdmin;
+    const btn = document.getElementById("ಚಿನ್ವತ (ಸುನಿಲ್ )");
+    btn.textContent = "ಚಿನ್ವತ (ಸುನಿಲ್)"; btn.onclick = logoutAdmin;
     document.getElementById("adminPanel").style.display = "block";
     document.getElementById("loginMsg").textContent = "✅ Admin Login ಯಶಸ್ವಿ";
     render();
@@ -176,8 +176,8 @@ function showAdminLogin() {
 function logoutAdmin() {
   isAdmin = false;
   document.getElementById("adminPanel").style.display = "none";
-  const btn = document.getElementById("ಚಿನ್ವತ (ಸುನಿಲ್) ");
-  btn.textContent = "🔑"; btn.onclick = showAdminLogin;
+  const btn = document.getElementById("ಚಿನ್ವತ (ಸುನಿಲ್ )");
+  btn.textContent = "ಚಿನ್ವತ (ಸುನಿಲ್)"; btn.onclick = showAdminLogin;
   render();
 }
 
